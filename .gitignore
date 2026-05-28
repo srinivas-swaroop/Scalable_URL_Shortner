@@ -1,0 +1,45 @@
+# dependencies
+node_modules/
+
+# environment variables
+.env
+
+# logs
+logs/
+*.log
+npm-debug.log*
+
+# runtime files
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# coverage
+coverage/
+
+# build output
+dist/
+
+# macOS files
+.DS_Store
+
+# vscode
+.vscode/
+
+# temporary files
+tmp/
+temp/
+
+# nodemon cache
+.nodemon/
+
+# eslint cache
+.eslintcache
+
+# yarn
+yarn-error.log
+yarn-debug.log*
+
+# package lock optional
+# package-lock.json
