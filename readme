@@ -1,0 +1,55 @@
+# Scalable URL Shortener Backend
+
+A production-oriented backend project built to explore real-world backend engineering and scalability concepts beyond basic CRUD applications.
+
+## Overview
+
+This project is a scalable URL shortener backend developed using Node.js, Express.js, MongoDB, and Mongoose. The main goal of the project was to understand how modern backend systems are designed, structured, and optimized for scalability and maintainability.
+
+The system allows users to generate shortened URLs, redirect users efficiently, and securely manage accounts using JWT-based authentication.
+
+## Features
+
+* URL shortening and redirection
+* JWT authentication and protected routes
+* Password hashing using bcrypt
+* RESTful API architecture
+* MVC-based backend structure
+* MongoDB integration using Mongoose
+* Modular and scalable code organization
+
+## Backend Concepts Explored
+
+* Authentication & Authorization
+* REST API Design
+* MongoDB Data Modeling
+* MVC Architecture
+* Middleware Usage
+* Scalable Backend Structuring
+* Secure Password Storage
+* Environment Configuration
+
+## Planned Scalability Enhancements
+
+To simulate real production-grade backend systems, the project is being extended with:
+
+* Redis caching for faster URL lookups
+* Queue-based asynchronous analytics processing
+* Elasticsearch integration for searching URLs
+* Dockerized deployment setup
+* Logging and monitoring systems
+* Rate limiting and request throttling
+
+## Tech Stack
+
+* Node.js
+* Express.js
+* MongoDB
+* Mongoose
+* JWT
+* bcrypt
+* nanoid
+
+## Objective
+
+The purpose of this project was not just to build a functional application, but to practically learn and implement scalable backend engineering concepts commonly used in production systems.
